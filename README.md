@@ -1,142 +1,241 @@
-
 <a id="top"></a>
 
 <div align="center">
 
-<img src="assets/hero.svg" width="830" alt="Deep Kevadiya — developer profile" />
+# Deep Kevadiya
 
-<p>
-  <a href="mailto:deepkevadiya18@gmail.com?subject=Hey%20Deep"><img src="assets/t-mail.svg" width="48" alt="Email" /></a>&nbsp;
-  <a href="assets/t-linkedin.svg"><img src="assets/t-linkedin.svg" width="48" alt="LinkedIn" /></a>&nbsp;
-  <a href="https://codeforces.com/profile/deepx241"><img src="assets/t-codeforces.svg" width="48" alt="Codeforces" /></a>&nbsp;
-  <a href="https://leetcode.com/u/deep__18/"><img src="assets/t-leetcode.svg" width="48" alt="LeetCode" /></a>
-</p>
+### Full Stack Developer · Competitive Programmer
 
-**[Projects](#projects)** · **[Competitive Programming](#competitive-programming)** · **[Technical Skills](#technical-skills)** · **[Contributions](#contributions)**
+**3rd year ICT · PDEU**
+
+`1,000+ Problems Solved` &nbsp;·&nbsp; `Building. Learning. Improving.`
+
+[![Email](https://img.shields.io/badge/Email-Contact-1e293b?style=flat-square&logo=gmail&logoColor=7dd3fc)](mailto:deepkevadiya18@gmail.com?subject=Hey%20Deep)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-1e293b?style=flat-square&logo=linkedin&logoColor=7dd3fc)](https://www.linkedin.com/in/deep-kevadiya-690303322)
+[![Codeforces](https://img.shields.io/badge/Codeforces-Profile-1e293b?style=flat-square&logo=codeforces&logoColor=7dd3fc)](https://codeforces.com/profile/deepx241)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-1e293b?style=flat-square&logo=leetcode&logoColor=7dd3fc)](https://leetcode.com/u/deep__18/)
 
 </div>
-
----
-
-<a id="projects"></a>
 
 <div align="center">
-  <img src="assets/sec-projects.svg" width="830" alt="Projects" />
+
+[About](#about) &nbsp;·&nbsp; [Projects](#projects) &nbsp;·&nbsp; [Toolbox](#toolbox) &nbsp;·&nbsp; [GitHub](#github) &nbsp;·&nbsp; [Problem Solving](#problem-solving) &nbsp;·&nbsp; [Contact](#contact)
+
 </div>
-
-<img src="assets/p1.svg" width="830" alt="CollegeIQ" />
-
-- **Discovery:** Browse structured college profiles.
-- **Comparison:** Compare courses, fees, and placement data side by side.
-- **Community:** Explore ratings and user-written reviews.
-- **Responsive:** Designed for different screen sizes.
-
-<details>
-  <summary><strong>CollegeIQ — architecture and data model</strong></summary>
-
-  ```mermaid
-  flowchart LR
-      UI["Next.js · React · TypeScript"] --> S["Server logic"] --> P["Prisma ORM"] --> DB[("PostgreSQL")]
-  ```
-
-  ```mermaid
-  erDiagram
-      COLLEGE ||--o{ COURSE : offers
-      COLLEGE ||--o{ REVIEW : receives
-      USER ||--o{ REVIEW : writes
-  ```
-</details>
 
 <br/>
 
-<a href="https://github.com/Deepx241/flux-chat">
-  <img src="assets/p2.svg" width="830" alt="Flux Chat" />
-</a>
+<!-- ══════════════ ABOUT ══════════════ -->
+<a id="about"></a>
+
+## About
+
+> I build full stack products and solve problems for sport. 1,000+ problems on the board and a growing set of shipped projects.
+>
+> **Build. Break. Learn. Repeat.**
+
+
+<!-- ══════════════ PROJECTS ══════════════ -->
+<a id="projects"></a>
+
+## Projects
+
+### CollegeIQ &nbsp;<sub>★ featured</sub>
+
+> **A full-stack platform to discover, compare and review colleges.** Courses, fees, placements, ratings and student reviews in one structured, searchable place.
+
+<img src="https://img.shields.io/badge/Next.js_16-0b1220?style=flat-square&logo=next.js"/> <img src="https://img.shields.io/badge/React_19-0b1220?style=flat-square&logo=react&logoColor=61DAFB"/> <img src="https://img.shields.io/badge/TypeScript_5-0b1220?style=flat-square&logo=typescript&logoColor=3178C6"/> <img src="https://img.shields.io/badge/PostgreSQL-0b1220?style=flat-square&logo=postgresql&logoColor=4169E1"/> <img src="https://img.shields.io/badge/Prisma-0b1220?style=flat-square&logo=prisma&logoColor=white"/> <img src="https://img.shields.io/badge/Tailwind-0b1220?style=flat-square&logo=tailwindcss&logoColor=06B6D4"/>
+
+- **Discovery:** browse structured college profiles
+- **Comparison:** courses, fees and placement data side by side
+- **Community:** ratings and user-written reviews
+- **Responsive** across screen sizes
+
+<details>
+<summary><b>Architecture and data model</b> <sub>(expand)</sub></summary>
+<br/>
+
+```mermaid
+flowchart LR
+    UI["Next.js · React · TypeScript"] --> S["Server logic"] --> P["Prisma ORM"] --> DB[("PostgreSQL")]
+```
+
+```mermaid
+erDiagram
+    COLLEGE ||--o{ COURSE : offers
+    COLLEGE ||--o{ REVIEW : receives
+    USER    ||--o{ REVIEW : writes
+```
+
+</details>
+
+### More work
+
+<details>
+<summary><b>Flux Chat</b> &nbsp;<sub>real-time messaging · MERN</sub></summary>
+<br/>
 
 A real-time messaging platform focused on instant communication and responsive UX.
 
-- Socket.IO messaging and online/offline presence.
-- JWT authentication and one-to-one conversations.
-- Cloudinary image sharing, MongoDB Atlas, and REST backend.
+- Socket.IO messaging, online/offline presence
+- JWT authentication, one-to-one conversations
+- Cloudinary image sharing, MongoDB Atlas, REST backend
+
+`React` `Vite` `Tailwind` `Node.js` `Express` `MongoDB` `Socket.IO` `JWT` `Cloudinary`
+
+**[Open repository →](https://github.com/Deepx241/flux-chat)**
+
+</details>
+
+<details>
+<summary><b>Problem Tracker</b> &nbsp;<sub>coding progress dashboard</sub></summary>
+<br/>
+
+Track progress across LeetCode, Codeforces and other platforms in one place.
+
+- JWT authentication, full CRUD
+- Search, filters, sorting and pagination
+- Responsive UI
+
+`Next.js` `React` `Node.js` `Express` `MongoDB` `Tailwind` `JWT`
+
+**[Open repository →](https://github.com/Deepx241/problem-tracker)**
+
+</details>
+
+<details>
+<summary><b>BlogPort</b> &nbsp;<sub>full-stack blogging platform</sub></summary>
+<br/>
+
+Create, edit, publish and manage blogs with a comfortable reading experience.
+
+- Authentication, blog CRUD, REST APIs, responsive design
+
+`React` `Node.js` `Express` `MongoDB` `JWT`
+
+</details>
+
+<details>
+<summary><b>AI Resume Builder</b> &nbsp;<sub>ATS-friendly resumes</sub></summary>
+<br/>
+
+Generates professional, ATS-friendly resumes with intelligent suggestions.
+
+- AI-assisted generation, ATS-friendly templates, resume export
+
+`React` `Node.js` `MongoDB` `OpenAI API`
+
+</details>
+
+
+<!-- ══════════════ TOOLBOX ══════════════ -->
+<a id="toolbox"></a>
+
+## Toolbox
+
+<p>
+<a href="https://isocpp.org/"><img title="C++" alt="C++" height="40" src="https://skillicons.dev/icons?i=cpp&theme=dark"/></a>
+<a href="https://developer.mozilla.org/docs/Web/JavaScript"><img title="JavaScript" alt="JavaScript" height="40" src="https://skillicons.dev/icons?i=js&theme=dark"/></a>
+<a href="https://www.typescriptlang.org/"><img title="TypeScript" alt="TypeScript" height="40" src="https://skillicons.dev/icons?i=ts&theme=dark"/></a>
+<a href="https://react.dev/"><img title="React" alt="React" height="40" src="https://skillicons.dev/icons?i=react&theme=dark"/></a>
+<a href="https://nextjs.org/"><img title="Next.js" alt="Next.js" height="40" src="https://skillicons.dev/icons?i=nextjs&theme=dark"/></a>
+<a href="https://tailwindcss.com/"><img title="Tailwind CSS" alt="Tailwind" height="40" src="https://skillicons.dev/icons?i=tailwind&theme=dark"/></a>
+<a href="https://vite.dev/"><img title="Vite" alt="Vite" height="40" src="https://skillicons.dev/icons?i=vite&theme=dark"/></a>
+<a href="https://nodejs.org/"><img title="Node.js" alt="Node.js" height="40" src="https://skillicons.dev/icons?i=nodejs&theme=dark"/></a>
+<a href="https://expressjs.com/"><img title="Express" alt="Express" height="40" src="https://skillicons.dev/icons?i=express&theme=dark"/></a>
+<a href="https://www.mongodb.com/"><img title="MongoDB" alt="MongoDB" height="40" src="https://skillicons.dev/icons?i=mongodb&theme=dark"/></a>
+<a href="https://www.postgresql.org/"><img title="PostgreSQL" alt="PostgreSQL" height="40" src="https://skillicons.dev/icons?i=postgres&theme=dark"/></a>
+<a href="https://www.mysql.com/"><img title="MySQL" alt="MySQL" height="40" src="https://skillicons.dev/icons?i=mysql&theme=dark"/></a>
+<a href="https://www.prisma.io/"><img title="Prisma" alt="Prisma" height="40" src="https://skillicons.dev/icons?i=prisma&theme=dark"/></a>
+<a href="https://git-scm.com/"><img title="Git" alt="Git" height="40" src="https://skillicons.dev/icons?i=git&theme=dark"/></a>
+<a href="https://www.postman.com/"><img title="Postman" alt="Postman" height="40" src="https://skillicons.dev/icons?i=postman&theme=dark"/></a>
+<a href="https://code.visualstudio.com/"><img title="VS Code" alt="VS Code" height="40" src="https://skillicons.dev/icons?i=vscode&theme=dark"/></a>
+</p>
+
+<details>
+<summary><sub><b>Concepts I work with</b></sub></summary>
+<br/>
+
+`Data Structures` `Algorithms` `REST APIs` `Authentication` `Socket.IO` `Database Design` `Responsive UI` `Backend Development`
+
+</details>
+
+
+<!-- ══════════════ GITHUB ══════════════ -->
+<a id="github"></a>
+
+## GitHub
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=Deepx241&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true&bg_color=0d1117"/>
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=Deepx241&show_icons=true&theme=default&hide_border=true&rank_icon=github&include_all_commits=true"/>
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepx241&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117"/>
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Deepx241&layout=compact&theme=default&hide_border=true"/>
+</picture>
 
 <br/>
 
-<a href="https://github.com/Deepx241/problem-tracker">
-  <img src="assets/p3.svg" width="830" alt="Problem Tracker" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Deepx241&theme=tokyonight&hide_border=true&background=0d1117"/>
+  <img alt="GitHub streak" src="https://streak-stats.demolab.com?user=Deepx241&hide_border=true"/>
+</picture>
+
+<br/><br/>
+
+**Contribution graph, eaten by a snake**
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deepx241/Deepx241/output/github-snake-dark.svg"/>
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Deepx241/Deepx241/output/github-snake.svg"/>
+</picture>
+
+</div>
+
+
+<!-- ══════════════ PROBLEM SOLVING ══════════════ -->
+<a id="problem-solving"></a>
+
+## Problem Solving: 1,000+ solved
+
+<div align="center">
+
+<a href="https://leetcode.com/u/deep__18/">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/deep__18?theme=dark&ext=heatmap"/>
+  <img alt="LeetCode stats and submission heatmap" src="https://leetcard.jacoblin.cool/deep__18?theme=light&ext=heatmap"/>
+</picture>
 </a>
 
-Track progress across LeetCode, Codeforces, and other platforms in one place.
-
-- JWT authentication and full CRUD.
-- Search, filters, sorting, and pagination.
-- Responsive UI.
-
 <br/>
 
-<img src="assets/p4.svg" width="830" alt="BlogPort" />
+<a href="https://codeforces.com/profile/deepx241">
+  <img alt="Codeforces stats" src="https://codeforces-readme-stats.vercel.app/api/card?username=deepx241"/>
+</a>
 
-Create, edit, publish, and manage blogs with a comfortable reading experience.
-
-- Authentication, blog CRUD, REST APIs, and responsive design.
-
-<br/>
-
-<img src="assets/p5.svg" width="830" alt="Resume Builder" />
-
-Generate professional, ATS-friendly resumes with intelligent suggestions.
-
-- AI-assisted generation, ATS-friendly templates, and resume export.
-
----
-
-<a id="competitive-programming"></a>
-
-<div align="center">
-  <img src="assets/sec-cp.svg" width="830" alt="Competitive Programming" />
-
-  <p><strong>1,000+ Problems Solved</strong></p>
-
-  <a href="https://codeforces.com/profile/deepx241">
-    <img src="assets/cf.svg" width="405" alt="Codeforces profile" />
-  </a>&nbsp;
-  <a href="https://leetcode.com/u/deep__18/">
-    <img src="assets/lc.svg" width="405" alt="LeetCode profile" />
-  </a>
-
-  <a href="https://leetcode.com/u/deep__18/">
-    <img src="https://leetcard.jacoblin.cool/deep__18?theme=dark&ext=heatmap" width="830" alt="LeetCode submission heatmap" />
-  </a>
 </div>
 
----
 
-<a id="technical-skills"></a>
+<!-- ══════════════ CONTACT ══════════════ -->
+<a id="contact"></a>
 
-<div align="center">
-  <img src="assets/sec-skills.svg" width="830" alt="Technical Skills" />
-  <img src="assets/skills.svg" width="830" alt="Technical skills overview" />
-</div>
-
----
-
-<a id="contributions"></a>
+## Contact
 
 <div align="center">
-  <img src="assets/sec-snake.svg" width="830" alt="Contributions" />
 
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Deepx241/Deepx241/output/github-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/Deepx241/Deepx241/output/github-snake.svg" width="830" alt="GitHub contribution snake" />
-  </picture>
+<a href="mailto:deepkevadiya18@gmail.com?subject=Hey%20Deep"><img src="https://img.shields.io/badge/Send_an_email-1e293b?style=for-the-badge"/></a>
+<a href="https://www.linkedin.com/in/deep-kevadiya-690303322"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-1e293b?style=for-the-badge"/></a>
+<a href="https://codeforces.com/profile/deepx241"><img src="https://img.shields.io/badge/Challenge_me-1e293b?style=for-the-badge"/></a>
 
-  <br/><br/>
+<br/><br/>
 
-  <a href="mailto:deepkevadiya18@gmail.com?subject=Hey%20Deep"><img src="assets/b-email.svg" alt="Email" /></a>
-  <a href="https://www.linkedin.com/in/deep-kevadiya-690303322"><img src="assets/b-linkedin.svg" alt="LinkedIn" /></a>
-  <a href="https://codeforces.com/profile/deepx241"><img src="assets/b-cf.svg" alt="Codeforces" /></a>
+<sub>If you have an interesting problem, I'd love to hear it.</sub>
 
-  <sub>If you have an interesting problem, I'd love to hear it.</sub>
+<br/><br/>
 
-  <br/>
-  <a href="#top"><sub>↑ Back to top</sub></a>
+<a href="#top"><sub>↑ back to top</sub></a>
+
 </div>
